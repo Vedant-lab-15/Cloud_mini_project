@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment files (never commit secrets)
+.env
+backend/.env
+*.env.local
+
+# Build output
+frontend/build/
+frontend/.cache/
+
+# Logs
+.logs/
+*.log
+npm-debug.log*
+
+# Runtime
+archives/
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Terraform state (contains sensitive data)
+infrastructure/.terraform/
+infrastructure/terraform.tfstate
+infrastructure/terraform.tfstate.backup
+infrastructure/terraform.tfvars
+
+# Demo notes (personal, not for repo)
+demo.md
+docs/CLOUD-DEMO-NOTES.md
